@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0-dev.10",
+  "versionCode": 10,
+  "apk": "https://github.com/chilavertsoftwaresolutions-code/Contador-arca/raw/main/contador_arca.apk",
+  "notas": "Escáner Wi-Fi (eSCL/AirScan) con alimentador y doble faz; compra/venta por el CUIT del emisor y «Pasar a Compras»; la app aprende dónde están los importes que corregís por proveedor; pide foto del pie si no encuentra los totales; Reportar problema por mail; Enviar al contador por mail; tutorial y aviso de versión nueva."
+}
