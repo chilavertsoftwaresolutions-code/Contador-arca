@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0-dev.12",
-  "versionCode": 12,
+  "version": "1.0.0-dev.13",
+  "versionCode": 13,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/Contador-arca/raw/main/contador_arca.apk",
-  "notas": "Lectura más rápida (salida temprana del OCR y lote de a 2); «N para revisar» y «Ya la revisé, está bien»; controles de crédito fiscal; Excel del Portal IVA; lista de apócrifos; planilla con columnas a medida; Ganancias personas humanas (papel de trabajo)."
+  "notas": "Lectura de fotos más precisa: se conservan percepciones municipales y nacionales con el QR, facturas C/exentas, votación entre lecturas más segura y aviso cuando lo aprendido de un proveedor no coincide. Una sola tolerancia de cierre de importes en toda la app."
 }
