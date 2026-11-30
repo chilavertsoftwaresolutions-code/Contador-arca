@@ -6,7 +6,7 @@ App Android para comercios y estudios contables de Argentina: lee facturas de pa
 
 [Descargar Contador ARCA para Android (APK)](https://github.com/chilavertsoftwaresolutions-code/Contador-arca/raw/main/contador_arca.apk)
 
-Versión actual: 1.0.0-dev.13 · Requiere Android 7.0 o superior · 30 días gratis con todas las funciones.
+Versión actual: 1.0.0-dev.14 · Requiere Android 7.0 o superior · 30 días gratis con todas las funciones.
 
 ## Cómo instalar
 

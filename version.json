@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0-dev.13",
-  "versionCode": 13,
+  "version": "1.0.0-dev.14",
+  "versionCode": 14,
   "apk": "https://github.com/chilavertsoftwaresolutions-code/Contador-arca/raw/main/contador_arca.apk",
-  "notas": "Lectura de fotos más precisa: se conservan percepciones municipales y nacionales con el QR, facturas C/exentas, votación entre lecturas más segura y aviso cuando lo aprendido de un proveedor no coincide. Una sola tolerancia de cierre de importes en toda la app."
+  "notas": "Inicio renovado: posición de IVA con trazabilidad, ventas vs compras de 6 meses, accesos rápidos, alertas y vencimientos; Modo Estudio con buscador, pestañas por estado y avance por cliente. Tema oscuro azul marino. Sin quitar ninguna función."
 }
